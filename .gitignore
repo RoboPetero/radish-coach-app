@@ -54,3 +54,4 @@ app.*.map.json
 **/xcuserdata/
 tmp_voice_samples/
 codex_backups/
+local_private/
