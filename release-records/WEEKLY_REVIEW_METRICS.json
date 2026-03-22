@@ -1,0 +1,129 @@
+﻿{
+    "updatedAt":  "2026-02-22 23:11:44",
+    "reviewCounts":  {
+                         "totalWeeklyReviews":  0,
+                         "totalRetrospectives":  0,
+                         "reviewsMissingDecision":  0,
+                         "reviewsMissingConfidence":  0,
+                         "reviewsWithoutActions":  0
+                     },
+    "actionCounts":  {
+                         "totalActions":  0,
+                         "open":  0,
+                         "inProgress":  0,
+                         "done":  0,
+                         "blocked":  0,
+                         "overdue":  0,
+                         "overdueP0":  0,
+                         "overdueP1":  0
+                     },
+    "decisionCounts":  {
+                           "goWithWatch":  0,
+                           "holdRelease":  0,
+                           "stopRelease":  0
+                       },
+    "latestReview":  {
+                         "weekWindow":  "-",
+                         "decisionCode":  "-",
+                         "confidence":  "-",
+                         "reviewCompletedAt":  "-",
+                         "reviewAgeDays":  null,
+                         "sourcePath":  "-"
+                     },
+    "qualitySignals":  {
+                           "overdueSeverity":  "none",
+                           "overdueWarningThreshold":  1,
+                           "overdueCriticalThreshold":  3,
+                           "overdueP0CriticalThreshold":  1
+                       },
+    "ownerSla":  {
+                     "enabled":  true,
+                     "severity":  "none",
+                     "ownersTracked":  0,
+                     "ownersWithOverdue":  0,
+                     "ownersWithOverdueP0":  0,
+                     "ownersWithBreach":  0,
+                     "criticalOwners":  0,
+                     "warningOwners":  0,
+                     "suggestedEscalationTarget":  "-",
+                     "escalationMatrixFile":  "release-records/ONCALL_ESCALATION_MATRIX_TEMPLATE.md",
+                     "thresholds":  {
+                                        "maxOpenActionsPerOwner":  8,
+                                        "maxOverdueActionsPerOwner":  2,
+                                        "criticalIfOwnerHasOverdueP0":  true,
+                                        "warningOwnersWithOverdueThreshold":  1,
+                                        "criticalOwnersWithOverdueThreshold":  3,
+                                        "maxOverdueDaysByPriority":  {
+                                                                         "P0":  0,
+                                                                         "P1":  2,
+                                                                         "P2":  5,
+                                                                         "default":  3
+                                                                     }
+                                    }
+                 },
+    "ownerAck":  {
+                     "enabled":  true,
+                     "severity":  "none",
+                     "totalEntries":  0,
+                     "pendingCount":  0,
+                     "overduePendingCount":  0,
+                     "criticalPendingCount":  0,
+                     "criticalOverduePendingCount":  0,
+                     "acknowledgedCount":  0,
+                     "resolvedCount":  0,
+                     "dismissedCount":  0,
+                     "ackedCount":  0,
+                     "onTimeCount":  0,
+                     "lateCount":  0,
+                     "onTimeRatePercent":  null,
+                     "meanAckMinutes":  null,
+                     "meanCriticalAckMinutes":  null,
+                     "maxAckMinutes":  null,
+                     "suggestedEscalationTarget":  "-",
+                     "escalationMatrixFile":  "release-records/ONCALL_ESCALATION_MATRIX_TEMPLATE.md",
+                     "thresholds":  {
+                                        "maxPendingAcks":  3,
+                                        "maxOverduePendingAcks":  1,
+                                        "minOnTimeAckRatePercent":  80,
+                                        "maxCriticalAckMinutes":  60,
+                                        "maxUnresolvedEscalations":  3,
+                                        "maxCriticalUnresolvedEscalations":  0,
+                                        "maxOverdueUnresolvedEscalations":  1,
+                                        "maxCriticalResolveMinutes":  240,
+                                        "maxAckMinutesBySeverity":  {
+                                                                        "critical":  30,
+                                                                        "warning":  120,
+                                                                        "none":  240
+                                                                    },
+                                        "resolveSlaMinutesBySeverity":  {
+                                                                            "critical":  180,
+                                                                            "warning":  1440,
+                                                                            "none":  2880
+                                                                        }
+                                    }
+                 },
+    "ownerEscalation":  {
+                            "enabled":  true,
+                            "severity":  "none",
+                            "unresolvedCount":  0,
+                            "criticalUnresolvedCount":  0,
+                            "overdueUnresolvedCount":  0,
+                            "criticalOverdueUnresolvedCount":  0,
+                            "closedCount":  0,
+                            "handledCount":  0,
+                            "meanHandleMinutes":  null,
+                            "meanCriticalHandleMinutes":  null,
+                            "maxHandleMinutes":  null,
+                            "suggestedEscalationTarget":  "-",
+                            "escalationMatrixFile":  "release-records/ONCALL_ESCALATION_MATRIX_TEMPLATE.md",
+                            "thresholds":  {
+                                               "maxUnresolvedEscalations":  3,
+                                               "maxCriticalUnresolvedEscalations":  0,
+                                               "maxOverdueUnresolvedEscalations":  1,
+                                               "maxCriticalResolveMinutes":  240
+                                           }
+                        },
+    "ownerStats":  [
+
+                   ]
+}

@@ -1,0 +1,11 @@
+﻿{
+    "updatedAt":  "2026-02-22 23:11:44",
+    "policyFile":  "release-records/ALERT_POLICY.json",
+    "consecutiveAlertRuns":  0,
+    "consecutiveCriticalRuns":  0,
+    "warningToCriticalAfterConsecutiveRuns":  2,
+    "holdReleaseAfterConsecutiveCriticalRuns":  2,
+    "ruleStreaks":  {
+
+                    }
+}

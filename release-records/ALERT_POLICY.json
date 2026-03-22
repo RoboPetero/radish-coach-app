@@ -1,0 +1,53 @@
+{
+  "defaultThresholds": {
+    "consecutiveFailThreshold": 2,
+    "failureRateThresholdPercent": 50,
+    "failureRateWindowSize": 5,
+    "minSamplesForFailureRate": 3,
+    "dailyFailThreshold": 1,
+    "dailyPendingThreshold": 1
+  },
+  "buildTypeOverrides": {
+    "debug": {
+      "failureRateThresholdPercent": 70,
+      "dailyPendingThreshold": 2
+    },
+    "release": {
+      "failureRateThresholdPercent": 50,
+      "dailyPendingThreshold": 1
+    }
+  },
+  "deviceGroupRules": [
+    {
+      "name": "emulator",
+      "matchPatterns": [
+        "emulator",
+        "sdk_gphone",
+        "simulator"
+      ],
+      "thresholdOverrides": {
+        "dailyPendingThreshold": 2
+      }
+    },
+    {
+      "name": "physical",
+      "matchPatterns": [
+        "pixel",
+        "huawei",
+        "xiaomi",
+        "oppo",
+        "vivo",
+        "oneplus",
+        "samsung",
+        "iphone"
+      ],
+      "thresholdOverrides": {
+        "dailyPendingThreshold": 1
+      }
+    }
+  ],
+  "escalationPolicy": {
+    "warningToCriticalAfterConsecutiveRuns": 2,
+    "holdReleaseAfterConsecutiveCriticalRuns": 2
+  }
+}

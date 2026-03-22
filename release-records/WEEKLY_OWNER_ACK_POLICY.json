@@ -1,0 +1,28 @@
+{
+  "enabled": true,
+  "maxAckMinutesBySeverity": {
+    "critical": 30,
+    "warning": 120,
+    "none": 240,
+    "default": 120
+  },
+  "maxPendingAcks": 3,
+  "maxOverduePendingAcks": 1,
+  "minOnTimeAckRatePercent": 80,
+  "maxCriticalAckMinutes": 60,
+  "maxUnresolvedEscalations": 3,
+  "maxCriticalUnresolvedEscalations": 0,
+  "maxOverdueUnresolvedEscalations": 1,
+  "maxCriticalResolveMinutes": 240,
+  "resolveSlaMinutesBySeverity": {
+    "critical": 180,
+    "warning": 1440,
+    "none": 2880,
+    "default": 1440
+  },
+  "escalationMatrixFile": "release-records/ONCALL_ESCALATION_MATRIX_TEMPLATE.md",
+  "escalationTargets": {
+    "warning": "L2",
+    "critical": "L3 + L4"
+  }
+}

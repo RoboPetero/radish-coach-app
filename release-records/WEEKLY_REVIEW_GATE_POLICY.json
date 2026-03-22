@@ -1,0 +1,23 @@
+{
+  "maxLatestReviewAgeDays": 14,
+  "maxMissingDecision": 0,
+  "maxMissingConfidence": 0,
+  "maxReviewsWithoutActions": 0,
+  "maxOverdueActions": 3,
+  "maxOverdueP0Actions": 0,
+  "failOnOverdueSeverity": "critical",
+  "maxOwnersWithSlaBreach": 2,
+  "maxCriticalOwnerSlaBreach": 0,
+  "failOnOwnerSlaSeverity": "critical",
+  "maxPendingOwnerAcks": 3,
+  "maxOverduePendingOwnerAcks": 1,
+  "minOwnerAckOnTimeRatePercent": 80,
+  "maxCriticalAckMinutes": 60,
+  "failOnOwnerAckSeverity": "critical",
+  "maxUnresolvedEscalations": 3,
+  "maxCriticalUnresolvedEscalations": 0,
+  "maxOverdueUnresolvedEscalations": 1,
+  "maxCriticalResolveMinutes": 240,
+  "failOnEscalationSeverity": "critical",
+  "requireAtLeastOneWeeklyReview": false
+}

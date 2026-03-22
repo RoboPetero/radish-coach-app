@@ -1,0 +1,19 @@
+{
+  "enabled": true,
+  "maxOverdueDaysByPriority": {
+    "P0": 0,
+    "P1": 2,
+    "P2": 5,
+    "default": 3
+  },
+  "maxOpenActionsPerOwner": 8,
+  "maxOverdueActionsPerOwner": 2,
+  "criticalIfOwnerHasOverdueP0": true,
+  "warningOwnersWithOverdueThreshold": 1,
+  "criticalOwnersWithOverdueThreshold": 3,
+  "escalationMatrixFile": "release-records/ONCALL_ESCALATION_MATRIX_TEMPLATE.md",
+  "escalationTargets": {
+    "warning": "L2",
+    "critical": "L3 + L4"
+  }
+}

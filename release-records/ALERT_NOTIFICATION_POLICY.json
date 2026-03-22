@@ -1,0 +1,16 @@
+{
+  "enabled": false,
+  "notifyMode": "on_anomaly",
+  "webhookUrl": "",
+  "emailTo": "",
+  "subjectPrefix": "[Release Gate]",
+  "emailAttachmentPath": "release-records/RISK_ANOMALY_ALERTS.md",
+  "dedupWindowMinutes": 30,
+  "stateMaxEntries": 200,
+  "quietHours": {
+    "enabled": false,
+    "start": "23:00",
+    "end": "08:00",
+    "allowCriticalDuringQuietHours": true
+  }
+}

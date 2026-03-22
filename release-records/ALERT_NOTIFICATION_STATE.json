@@ -1,0 +1,13 @@
+{
+  "updatedAt": "",
+  "policyFile": "release-records/ALERT_NOTIFICATION_POLICY.json",
+  "dedupWindowMinutes": 30,
+  "quietHours": {
+    "enabled": false,
+    "start": "23:00",
+    "end": "08:00",
+    "allowCriticalDuringQuietHours": true
+  },
+  "lastSent": [],
+  "events": []
+}
